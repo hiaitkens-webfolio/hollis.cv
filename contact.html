@@ -1,44 +1,72 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hollis Ione Aitkens | Contact</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hollis Ione Aitkens | Contact</title>
+  <!-- stylesheet -->
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    <header>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <div class="page-shell">
+    <!-- sticky left rail -->
+    <aside class="editorial-rail" aria-label="Primary site navigation">
+      <div>
         <a href="index.html" class="logo">Hollis Ione Aitkens</a>
-        <nav>
-            <ul>
-                <li><a href="index.html">Projects</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="cv.html">Curriculum Vitae</a></li>
-                <li><a href="contact.html" class="active">Contact</a></li>
-            </ul>
+
+        <nav aria-label="Primary">
+          <ul>
+            <li><a href="index.html"><span>Projects</span><span class="nav-num">01</span></a></li>
+            <li><a href="about.html"><span>About</span><span class="nav-num">02</span></a></li>
+            <li><a href="cv.html"><span>Curriculum Vitae</span><span class="nav-num">03</span></a></li>
+            <li><a href="contact.html" class="active" aria-current="page"><span>Contact</span><span class="nav-num">04</span></a></li>
+          </ul>
         </nav>
-    </header>
+      </div>
 
-    <main>
-        <h1>Get in Touch</h1>
-        <p class="subtitle">Connect regarding HCI research, PhD opportunities, or design collaborations.</p>
-
-        <div class="contact-grid">
-            <div class="contact-card">
-                <h3 style="color: var(--moss-green); margin-bottom: 1rem;">Direct Info &amp; Profiles</h3>
-                <p><strong>Email:</strong><br>
-                <a href="mailto:hiaitken@umich.edu" style="color: var(--burnt-orange);">hiaitken@umich.edu</a></p>
-                
-                <ul class="social-links">
-                    <li><a href="https://www.linkedin.com/in/hollis-aitkens-ba3763297/" target="_blank">LinkedIn &rarr;</a></li>
-                    <li><a href="https://github.com/hiaitkens-webfolio" target="_blank">GitHub &rarr;</a></li>
-                </ul>
-            </div>
-        </div>
-    </main>
-
-    <footer>
+      <!-- footer -->
+      <footer>
         <p>&copy; 2026 Hollis Ione Aitkens. All rights reserved.</p>
-    </footer>
+      </footer>
+    </aside>
+
+    <!-- main content -->
+    <main id="main-content">
+      <h1>Get in Touch</h1>
+      <p class="subtitle">Connect regarding HCI research, PhD opportunities, or design collaborations.</p>
+
+      <div class="contact-grid">
+        <!-- direct info -->
+        <section class="contact-card" aria-label="Direct info and profiles">
+          <h3>Direct Info &amp; Profiles</h3>
+          <p><strong>Email:</strong></p>
+          <p>hiaitken@umich.edu</p>
+
+          <ul class="social-links">
+            <li><a href="#">LinkedIn &rarr;</a></li>
+            <li><a href="#">GitHub &rarr;</a></li>
+          </ul>
+        </section>
+
+        <!-- contact form -->
+        <section class="form-card" aria-label="Contact form">
+          <form action="mailto:hiaitken@umich.edu" method="post" enctype="text/plain">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required autocomplete="name" />
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required autocomplete="email" />
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button type="submit">Send Message</button>
+          </form>
+        </section>
+      </div>
+    </main>
+  </div>
 </body>
 </html>
